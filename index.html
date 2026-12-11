@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="vi" data-type="service" data-radius="soft">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hà Phạm Hồng Ngọc — Content Marketing Intern</title>
+  <meta name="description" content="Portfolio của Hà Phạm Hồng Ngọc — Sinh viên Digital Marketing (FTU), ứng tuyển vị trí Content Marketing Intern." />
+  <meta name="page-type" content="service" />
+  <meta name="site-kind" content="other" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="future-backdrop" aria-hidden="true">
+    <div class="future-grid"></div>
+    <div class="future-glow glow-cyan"></div>
+    <div class="future-glow glow-coral"></div>
+    <div class="future-glow glow-teal"></div>
+  </div>
+  <a href="#main" class="skip-link" data-i18n="skip">Chuyển đến nội dung chính</a>
+
+  <header class="site-header" id="top">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ Hà Phạm Hồng Ngọc">
+        <span class="brand-mark" aria-hidden="true">HN</span>
+        <span class="brand-text">Hà Phạm Hồng Ngọc</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#about" data-i18n="nav.about">Thế mạnh</a>
+        <a href="#works" data-i18n="nav.works">Dự án</a>
+        <a href="#angles" data-i18n="nav.angles">Quy trình</a>
+        <a href="#background" data-i18n="nav.background">Học vấn &amp; Kỹ năng</a>
+        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Chuyển đổi ngôn ngữ Việt / Anh">
+          <span class="lang-pill active" data-lang="vi">VI</span>
+          <span class="lang-pill" data-lang="en">EN</span>
+        </button>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="printBtn" data-i18n="nav.print">
+          Xuất PDF
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about" data-i18n="nav.about">Thế mạnh</a>
+      <a href="#works" data-i18n="nav.works">Dự án</a>
+      <a href="#angles" data-i18n="nav.angles">Quy trình</a>
+      <a href="#background" data-i18n="nav.background">Học vấn &amp; Kỹ năng</a>
+      <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: Orchestrated entrance on load -->
+    <section class="hero section" data-enter>
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape shape-ring" data-parallax="20"></span>
+        <span class="shape shape-coral" data-parallax="-16"></span>
+        <span class="shape shape-amber" data-parallax="14"></span>
+      </div>
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <p class="hero-role" data-i18n="hero.eyebrow">Ứng tuyển vị trí Content Marketing Intern</p>
+
+          <h1 class="hero-title" data-i18n="hero.headline">
+            Hà Phạm Hồng Ngọc: xây dựng nội dung đa nền tảng từ insight người đọc
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Sinh viên chuyên ngành <strong>Digital Marketing</strong> tại <strong>Đại học Ngoại thương (FTU)</strong>. Kết hợp khả năng viết mạch lạc, tư duy khai thác chân dung khách hàng và nền tảng ngoại ngữ (<strong>IELTS 7.0</strong>, tiếng Hàn sơ cấp) để sản xuất nội dung truyền thông đồng bộ giữa câu chữ và hình ảnh.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#works" class="btn btn-primary" data-i18n="hero.ctaWorks">Xem kinh nghiệm &amp; dự án</a>
+            <button type="button" class="btn btn-secondary" id="copyHeroEmail" data-copy="lhale973@gmail.com">
+              <span data-i18n="hero.ctaEmail">Sao chép Email</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-dossier" aria-label="Thông tin hồ sơ nhanh">
+          <!-- Để thêm ảnh chân dung, đặt file avatar.jpg cùng thư mục và bỏ comment dòng <img> dưới đây -->
+          <!-- <img src="avatar.jpg" alt="Chân dung Hà Phạm Hồng Ngọc" class="portrait-photo" /> -->
+          <dl class="dossier-list">
+            <div class="dossier-item">
+              <dt data-i18n="hero.metric1Label">GPA tích lũy (FTU)</dt>
+              <dd>8.5/10</dd>
+            </div>
+            <div class="dossier-item">
+              <dt data-i18n="hero.metric2Label">Chứng chỉ tiếng Anh</dt>
+              <dd>IELTS 7.0</dd>
+            </div>
+            <div class="dossier-item">
+              <dt data-i18n="hero.metric3Label">Ngoại ngữ bổ trợ</dt>
+              <dd data-i18n="hero.metric3Value">Tiếng Hàn sơ cấp</dd>
+            </div>
+            <div class="dossier-item">
+              <dt data-i18n="hero.platformKey">Kênh triển khai</dt>
+              <dd>Facebook, Instagram, TikTok</dd>
+            </div>
+            <div class="dossier-item">
+              <dt data-i18n="hero.toolsKey">Công cụ sử dụng</dt>
+              <dd>Canva, Google Docs, Sheets</dd>
+            </div>
+            <div class="dossier-item">
+              <dt data-i18n="hero.focusKey">Thế mạnh chính</dt>
+              <dd data-i18n="hero.focusVal">Content Plan &amp; Storytelling</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- KINETIC EDITORIAL TICKER -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Content Strategy</span>
+        <span>Audience Insight</span>
+        <span>Social Storytelling</span>
+        <span>Copy &amp; Visual Sync</span>
+        <span>Facebook / Instagram / TikTok</span>
+        <span>Canva Design</span>
+        <span>IELTS 7.0</span>
+        <span>Content Strategy</span>
+        <span>Audience Insight</span>
+        <span>Social Storytelling</span>
+        <span>Copy &amp; Visual Sync</span>
+        <span>Facebook / Instagram / TikTok</span>
+        <span>Canva Design</span>
+        <span>IELTS 7.0</span>
+      </div>
+    </div>
+
+    <!-- CORE STRENGTHS -->
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="about.title">Ba trọng tâm trong công việc nội dung</h2>
+          <p class="section-desc" data-i18n="about.desc">
+            Nền tảng đào tạo Marketing số tại Đại học Ngoại thương kết hợp với trải nghiệm thực tế tại các đơn vị truyền thông sinh viên.
+          </p>
+        </div>
+
+        <div class="pillars-row">
+          <article class="pillar-item" data-tone="coral">
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <h3 data-i18n="about.p1Title">Khai thác insight &amp; hành vi</h3>
+            <p data-i18n="about.p1Text">
+              Vận dụng kiến thức Hành vi Khách hàng và Thống kê &amp; Phân tích dữ liệu tại FTU để chọn góc tiếp cận sát với tâm lý người đọc mục tiêu.
+            </p>
+          </article>
+
+          <article class="pillar-item" data-tone="cobalt">
+            <span class="pillar-icon" aria-hidden="true">◈</span>
+            <h3 data-i18n="about.p2Title">Đồng bộ câu chữ &amp; hình ảnh</h3>
+            <p data-i18n="about.p2Text">
+              Phối hợp chặt chẽ cùng đội ngũ thiết kế hoặc trực tiếp dựng ấn phẩm trên Canva để caption và visual truyền tải thống nhất một thông điệp.
+            </p>
+          </article>
+
+          <article class="pillar-item" data-tone="teal">
+            <span class="pillar-icon" aria-hidden="true">✺</span>
+            <h3 data-i18n="about.p3Title">Ngoại ngữ &amp; bắt nhịp xu hướng</h3>
+            <p data-i18n="about.p3Text">
+              Với IELTS 7.0 và tiếng Hàn sơ cấp, mình chủ động đọc tài liệu marketing quốc tế, viết tiếng Anh tự nhiên và theo dõi xu hướng truyền thông trẻ.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORKS & EXPERIENCES -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <h2 class="section-title" data-i18n="works.title">Kinh nghiệm truyền thông &amp; Dự án</h2>
+            <p class="section-desc" data-i18n="works.desc">
+              Tổng hợp các hoạt động biên tập fanpage, sự kiện chuyên môn và cuộc thi marketing giai đoạn 2025 – 2027.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Lọc theo nhóm dự án">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="works.filterAll">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="social" data-i18n="works.filterSocial">Social &amp; Fanpage</button>
+            <button type="button" class="filter-btn" data-filter="campaign" data-i18n="works.filterCampaign">Chiến dịch &amp; Cuộc thi</button>
+            <button type="button" class="filter-btn" data-filter="event" data-i18n="works.filterEvent">Sự kiện &amp; PR</button>
+          </div>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <article class="work-entry" data-tone="cobalt" data-category="social event" data-case="ftu-business">
+            <div class="work-meta-row">
+              <span class="work-period">2026 – 2027</span>
+              <span class="work-category" data-i18n="works.tagSocial">Fanpage &amp; Branding</span>
+            </div>
+            <p class="work-role" data-i18n="works.c1Role">Cộng tác viên Truyền thông, Trường Kinh doanh (FTU)</p>
+            <h3 class="work-title" data-i18n="works.c1Title">Tuyến bài Fanpage &amp; Chào tân sinh viên K65</h3>
+            <p class="work-summary" data-i18n="works.c1Summary">
+              Lên content angle, biên tập bài quảng bá sự kiện học thuật – hướng nghiệp, viết series chào đón K65 và phối hợp đồng bộ copy với visual.
+            </p>
+            <div class="work-footer">
+              <div class="work-tags">
+                <span>Content Angle</span>
+                <span>Facebook Copy</span>
+                <span>K65 Welcome</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case="ftu-business">
+                <span data-i18n="works.viewDetail">Xem chi tiết</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="work-entry" data-tone="coral" data-category="campaign" data-case="loreal-brandstorm">
+            <div class="work-meta-row">
+              <span class="work-period">2026</span>
+              <span class="work-category" data-i18n="works.tagCampaign">Cuộc thi chuyên môn</span>
+            </div>
+            <p class="work-role" data-i18n="works.c2Role">Thành viên đội FITYMI, L'Oréal Brandstorm 2026</p>
+            <h3 class="work-title" data-i18n="works.c2Title">Nghiên cứu thị trường &amp; Chiến dịch Gen Z</h3>
+            <p class="work-summary" data-i18n="works.c2Summary">
+              Phân tích bối cảnh thị trường, khai thác insight khách hàng trẻ và đề xuất giải pháp truyền thông tiếp cận nhóm khách hàng mục tiêu.
+            </p>
+            <div class="work-footer">
+              <div class="work-tags">
+                <span>Market Research</span>
+                <span>Youth Insight</span>
+                <span>Campaign Concept</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case="loreal-brandstorm">
+                <span data-i18n="works.viewDetail">Xem chi tiết</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="work-entry" data-tone="teal" data-category="social campaign" data-case="digital-mkt-project">
+            <div class="work-meta-row">
+              <span class="work-period">2026</span>
+              <span class="work-category" data-i18n="works.tagProject">Dự án học phần</span>
+            </div>
+            <p class="work-role" data-i18n="works.c3Role">Content &amp; Visual Creator, Chương trình Marketing số</p>
+            <h3 class="work-title" data-i18n="works.c3Title">Dự án Truyền thông Chương trình Marketing số</h3>
+            <p class="work-summary" data-i18n="works.c3Summary">
+              Trực tiếp xây dựng concept nội dung tổng thể và tự thiết kế hệ thống ấn phẩm truyền thông đăng tải trên mạng xã hội.
+            </p>
+            <div class="work-footer">
+              <div class="work-tags">
+                <span>Social Concept</span>
+                <span>Canva Design</span>
+                <span>Multi-platform</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case="digital-mkt-project">
+                <span data-i18n="works.viewDetail">Xem chi tiết</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="work-entry" data-tone="amber" data-category="event" data-case="ftu-ieib">
+            <div class="work-meta-row">
+              <span class="work-period">2025 – 2026</span>
+              <span class="work-category" data-i18n="works.tagEvent">PR &amp; Sự kiện</span>
+            </div>
+            <p class="work-role" data-i18n="works.c4Role">Cộng tác viên, Viện Kinh tế &amp; Kinh doanh Quốc tế (FTU)</p>
+            <h3 class="work-title" data-i18n="works.c4Title">Biên tập PR Hội thảo &amp; Điều phối sự kiện</h3>
+            <p class="work-summary" data-i18n="works.c4Summary">
+              Soạn thông cáo, bài giới thiệu và tổng kết hội thảo chuyên môn; điều phối hậu cần và đón tiếp diễn giả doanh nghiệp.
+            </p>
+            <div class="work-footer">
+              <div class="work-tags">
+                <span>Press Release</span>
+                <span>Event Recap</span>
+                <span>Event Operations</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case="ftu-ieib">
+                <span data-i18n="works.viewDetail">Xem chi tiết</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT WORKFLOW (Genuine 3-step sequence per format) -->
+    <section class="section section-tinted" id="angles">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="angles.title">Quy trình viết theo từng định dạng</h2>
+          <p class="section-desc" data-i18n="angles.desc">
+            Chọn một định dạng để xem 3 bước triển khai từ mục tiêu truyền thông đến thành phẩm hoàn chỉnh.
+          </p>
+        </div>
+
+        <div class="workflow-shell">
+          <div class="showcase-tabs" role="tablist" aria-label="Định dạng nội dung">
+            <button type="button" class="showcase-tab active" data-tab="social" role="tab" aria-selected="true" data-i18n="angles.tab1">
+              Social Storytelling (Facebook / IG)
+            </button>
+            <button type="button" class="showcase-tab" data-tab="pr" role="tab" aria-selected="false" data-i18n="angles.tab2">
+              Bài PR &amp; Tổng kết Hội thảo
+            </button>
+            <button type="button" class="showcase-tab" data-tab="campaign" role="tab" aria-selected="false" data-i18n="angles.tab3">
+              Concept Chiến dịch &amp; Short-form
+            </button>
+          </div>
+
+          <div class="showcase-panel" id="showcasePanel" role="tabpanel">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACKGROUND: EDUCATION, TIMELINE & SKILLS -->
+    <section class="section" id="background">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="bg.title">Học vấn, Hoạt động &amp; Kỹ năng</h2>
+        </div>
+
+        <div class="bg-grid">
+          <div class="bg-col">
+            <h3 class="subsection-title" data-i18n="bg.eduTitle">Học vấn</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-period">2025 – <span data-i18n="bg.present">Hiện tại</span></span>
+                <h4 data-i18n="bg.ftuName">Trường Đại học Ngoại thương (FTU)</h4>
+                <p class="timeline-sub" data-i18n="bg.ftuMajor">Digital Marketing (Chương trình Marketing số), GPA: 8.5/10</p>
+                <p class="timeline-detail" data-i18n="bg.ftuCourses">
+                  Môn học liên quan: Quản trị Marketing, Quản trị Dịch vụ, Hành vi Khách hàng, Thống kê &amp; Phân tích dữ liệu.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-period">2022 – 2025</span>
+                <h4 data-i18n="bg.hsName">Trường THPT Chuyên Trần Phú</h4>
+                <p class="timeline-sub" data-i18n="bg.hsClass">Lớp Chuyên Hóa</p>
+                <p class="timeline-detail" data-i18n="bg.hsDetail">
+                  Rèn luyện tư duy logic, phân tích hệ thống và khả năng chịu áp lực học tập cường độ cao.
+                </p>
+              </div>
+            </div>
+
+            <h3 class="subsection-title mt-lg" data-i18n="bg.expTitle">Hoạt động truyền thông</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-period">2026 – 2027</span>
+                <h4 data-i18n="bg.exp1Title">Cộng tác viên Truyền thông, Trường Kinh doanh (FTU)</h4>
+                <p class="timeline-detail" data-i18n="bg.exp1Desc">
+                  Lên content angle, viết bài quảng bá sự kiện học thuật và hướng nghiệp, biên tập nội dung chào tân sinh viên K65 và đồng bộ copy với visual.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-period">2025 – 2026</span>
+                <h4 data-i18n="bg.exp2Title">Cộng tác viên, Viện Kinh tế và Kinh doanh Quốc tế (FTU)</h4>
+                <p class="timeline-detail" data-i18n="bg.exp2Desc">
+                  Soạn thảo thông cáo, bài giới thiệu hội thảo, bài tổng kết chuyên môn; điều phối hậu cần, đón tiếp diễn giả và hỗ trợ sự kiện kết nối doanh nghiệp.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-col">
+            <h3 class="subsection-title" data-i18n="bg.skillsTitle">Kỹ năng chuyên môn</h3>
+
+            <div class="skill-block">
+              <h4>Content Marketing</h4>
+              <ul class="skill-list">
+                <li data-i18n="bg.s1">Lên kế hoạch nội dung (Content Plan) theo mục tiêu từng chiến dịch</li>
+                <li data-i18n="bg.s2">Viết bài Social Media đa nền tảng (Facebook, Instagram, TikTok)</li>
+                <li data-i18n="bg.s3">Storytelling &amp; điều chỉnh văn phong phù hợp từng nhận diện thương hiệu</li>
+                <li data-i18n="bg.s4">Nghiên cứu chân dung &amp; khai thác insight khách hàng mục tiêu</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h4 data-i18n="bg.toolsHead">Thiết kế &amp; Công cụ</h4>
+              <div class="chip-wrap">
+                <span class="skill-chip">Canva (Social Post &amp; Slide)</span>
+                <span class="skill-chip">Google Docs</span>
+                <span class="skill-chip">Google Sheets</span>
+                <span class="skill-chip" data-i18n="bg.kwChip">Nghiên cứu từ khóa (cơ bản)</span>
+                <span class="skill-chip" data-i18n="bg.analyticsChip">Phân tích hiệu quả bài đăng (cơ bản)</span>
+              </div>
+            </div>
+
+            <div class="skill-block">
+              <h4 data-i18n="bg.langHead">Ngoại ngữ</h4>
+              <div class="lang-list">
+                <div class="lang-row">
+                  <div class="lang-row-head">
+                    <strong data-i18n="bg.enTitle">Tiếng Anh</strong>
+                    <span class="lang-level">IELTS 7.0</span>
+                  </div>
+                  <p data-i18n="bg.enDesc">Đọc hiểu tài liệu marketing quốc tế, dịch thuật và viết nội dung tiếng Anh tự nhiên.</p>
+                </div>
+                <div class="lang-row">
+                  <div class="lang-row-head">
+                    <strong data-i18n="bg.koTitle">Tiếng Hàn</strong>
+                    <span class="lang-level" data-i18n="bg.koLevel">Sơ cấp</span>
+                  </div>
+                  <p data-i18n="bg.koDesc">Giao tiếp cơ bản và nắm bắt nhanh xu hướng văn hóa, truyền thông Hàn Quốc.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-left">
+            <h2 class="contact-title" data-i18n="contact.title">Trao đổi cơ hội Content Marketing Intern</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Sẵn sàng tham gia phỏng vấn và bắt đầu công việc thực tập Content Marketing Intern.
+            </p>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-action">
+                <a href="mailto:lhale973@gmail.com" class="contact-value">lhale973@gmail.com</a>
+                <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="lhale973@gmail.com" data-i18n="contact.copy">Sao chép Email</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Hà Phạm Hồng Ngọc, Content Marketing Intern Portfolio (2026)</p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Về đầu trang</a>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Đóng chi tiết dự án">×</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
